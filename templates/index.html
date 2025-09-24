@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Prediction</title>
+</head>
+<body>
+    <h1>🏠 House Price Prediction</h1>
+    <form method="POST">
+        Bedrooms: <input type="number" name="room_bed" step="1" value="3"><br><br>
+        Bathrooms: <input type="number" name="room_bath" step="0.25" value="2"><br><br>
+        Living Area (sqft): <input type="number" name="living_measure" value="1500"><br><br>
+        Lot Size (sqft): <input type="number" name="lot_measure" value="5000"><br><br>
+        Quality (1-10): <input type="number" name="quality" step="1" value="7"><br><br>
+        Basement Area (sqft): <input type="number" name="basement" value="0"><br><br>
+        Year Built: <input type="number" name="yr_built" value="2000"><br><br>
+        Year Renovated: <input type="number" name="yr_renovated" value="0"><br><br>
+        Furnished (0=No, 1=Yes): <input type="number" name="furnished" value="0"><br><br>
+        Ceiling Type 1 (0=No, 1=Yes): <input type="number" name="ceil_1" value="0"><br><br>
+        Coast (0=No, 1=Yes): <input type="number" name="coast_1" value="0"><br><br>
+        Condition 2 (0=No, 1=Yes): <input type="number" name="condition_2" value="0"><br><br>
+        <input type="submit" value="Predict Price">
+    </form>
+
+    {% if predicted_price is not none %}
+        <h2>Predicted Price: ${{ predicted_price }}</h2>
+    {% endif %}
+</body>
+</html>
